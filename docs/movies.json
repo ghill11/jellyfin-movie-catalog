@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-21T02:59:29.1631465Z",
-  "count": 341,
+  "generated_at": "2026-12-14T20:34:32.0836944Z",
+  "count": 342,
   "movies": [
     {
       "title": "28 Days Later",
@@ -566,6 +566,19 @@
       ],
       "date_added": "2025-07-06T02:30:20.8887913Z",
       "tmdb_id": "52886"
+    },
+    {
+      "title": "A Charlie Brown Christmas",
+      "year": 1965,
+      "runtime_seconds": 1540,
+      "genres": [
+        "Animation",
+        "Family",
+        "Comedy",
+        "TV Movie"
+      ],
+      "date_added": "2026-12-14T20:31:05.4368901Z",
+      "tmdb_id": "13187"
     },
     {
       "title": "Charlie Wilson's War",

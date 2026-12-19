@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T22:58:05.0006787Z",
-  "count": 343,
+  "generated_at": "2026-12-19T05:42:06.7480022Z",
+  "count": 344,
   "movies": [
     {
       "title": "28 Days Later",
@@ -726,6 +726,19 @@
       ],
       "date_added": "2026-06-20T16:18:07.3100383Z",
       "tmdb_id": "864"
+    },
+    {
+      "title": "Coyote vs. Acme",
+      "year": 2026,
+      "runtime_seconds": 6130,
+      "genres": [
+        "Comedy",
+        "Adventure",
+        "Family",
+        "Animation"
+      ],
+      "date_added": "2026-12-19T05:37:44.1275474Z",
+      "tmdb_id": "1204680"
     },
     {
       "title": "Creepshow 2",

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T05:42:06.7480022Z",
-  "count": 344,
+  "generated_at": "2026-12-21T22:05:20.0744161Z",
+  "count": 345,
   "movies": [
     {
       "title": "28 Days Later",
@@ -3771,6 +3771,18 @@
       ],
       "date_added": "2025-06-29T02:18:19.0005587Z",
       "tmdb_id": "218"
+    },
+    {
+      "title": "Terminator 2: Judgment Day",
+      "year": 1991,
+      "runtime_seconds": 8143,
+      "genres": [
+        "Action",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "date_added": "2026-12-21T21:57:37.3991280Z",
+      "tmdb_id": "280"
     },
     {
       "title": "Terminator 3: Rise of the Machines",

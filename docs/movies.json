@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:17:03.6549295Z",
+  "generated_at": "2026-12-22T11:13:24.2495430Z",
   "count": 347,
   "movies": [
     {
@@ -356,16 +356,12 @@
       "tmdb_id": "90"
     },
     {
-      "title": "Beverly Hills Cop II",
-      "year": 1987,
+      "title": "Beverly Hills Copy II",
+      "year": null,
       "runtime_seconds": 6041,
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime"
-      ],
+      "genres": [],
       "date_added": "2026-12-22T03:07:06.8349252Z",
-      "tmdb_id": "96"
+      "tmdb_id": null
     },
     {
       "title": "Bill & Ted's Excellent Adventure",

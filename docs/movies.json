@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T22:05:20.0744161Z",
-  "count": 345,
+  "generated_at": "2026-12-22T00:50:28.7097676Z",
+  "count": 346,
   "movies": [
     {
       "title": "28 Days Later",
@@ -1135,6 +1135,18 @@
       ],
       "date_added": "2025-07-06T16:31:55.2240063Z",
       "tmdb_id": "10122"
+    },
+    {
+      "title": "Forrest Gump",
+      "year": 1994,
+      "runtime_seconds": 8349,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "date_added": "2026-12-22T00:43:37.1780146Z",
+      "tmdb_id": "13"
     },
     {
       "title": "Frankenstein 1970",

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T23:14:19.1673200Z",
-  "count": 349,
+  "generated_at": "2026-12-22T23:49:12.6314816Z",
+  "count": 350,
   "movies": [
     {
       "title": "28 Days Later",
@@ -1316,6 +1316,17 @@
       ],
       "date_added": "2025-07-09T01:51:32.4139607Z",
       "tmdb_id": "450465"
+    },
+    {
+      "title": "The Godfather",
+      "year": 1972,
+      "runtime_seconds": 10472,
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "date_added": "2026-12-22T23:40:45.2019226Z",
+      "tmdb_id": "238"
     },
     {
       "title": "Gods and Generals",

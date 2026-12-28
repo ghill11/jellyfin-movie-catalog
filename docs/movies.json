@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T20:35:55.8989389Z",
-  "count": 352,
+  "generated_at": "2026-12-28T22:09:52.3221225Z",
+  "count": 353,
   "movies": [
     {
       "title": "28 Days Later",
@@ -2580,6 +2580,18 @@
       ],
       "date_added": "2026-05-23T23:26:28.7829498Z",
       "tmdb_id": "1735"
+    },
+    {
+      "title": "The Naked Gun",
+      "year": 2025,
+      "runtime_seconds": 4972,
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Action"
+      ],
+      "date_added": "2026-12-28T20:33:49.3152331Z",
+      "tmdb_id": "1035259"
     },
     {
       "title": "National Lampoon's Vacation",

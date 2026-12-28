@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:09:52.3221225Z",
+  "generated_at": "2026-12-28T22:10:48.4840991Z",
   "count": 353,
   "movies": [
     {
@@ -2582,16 +2582,15 @@
       "tmdb_id": "1735"
     },
     {
-      "title": "The Naked Gun",
-      "year": 2025,
+      "title": "The Naked Gun: From the Files of Police Squad!",
+      "year": 1988,
       "runtime_seconds": 4972,
       "genres": [
         "Comedy",
-        "Crime",
-        "Action"
+        "Crime"
       ],
       "date_added": "2026-12-28T20:33:49.3152331Z",
-      "tmdb_id": "1035259"
+      "tmdb_id": "37136"
     },
     {
       "title": "National Lampoon's Vacation",

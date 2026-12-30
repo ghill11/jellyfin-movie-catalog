@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T04:03:34.7750811Z",
+  "generated_at": "2026-12-30T04:05:22.3427537Z",
   "count": 360,
   "movies": [
     {
@@ -1189,6 +1189,17 @@
       "tmdb_id": "229"
     },
     {
+      "title": "The Curse of Frankenstein",
+      "year": 1957,
+      "runtime_seconds": 4964,
+      "genres": [
+        "Horror",
+        "Science Fiction"
+      ],
+      "date_added": "2026-06-01T01:29:29.8280000Z",
+      "tmdb_id": "3079"
+    },
+    {
       "title": "Mary Shelley's Frankenstein",
       "year": 1994,
       "runtime_seconds": 7113,
@@ -1200,17 +1211,6 @@
       ],
       "date_added": "2026-05-31T22:50:03.4310000Z",
       "tmdb_id": "3036"
-    },
-    {
-      "title": "The Curse of Frankenstein",
-      "year": 1957,
-      "runtime_seconds": 4964,
-      "genres": [
-        "Horror",
-        "Science Fiction"
-      ],
-      "date_added": "2026-06-01T01:29:29.8280000Z",
-      "tmdb_id": "3079"
     },
     {
       "title": "Freddy vs. Jason",
@@ -1422,6 +1422,18 @@
       "tmdb_id": "1679"
     },
     {
+      "title": "The Return of Godzilla",
+      "year": 1984,
+      "runtime_seconds": 6127,
+      "genres": [
+        "Action",
+        "Horror",
+        "Science Fiction"
+      ],
+      "date_added": "2026-06-17T00:26:22.7350000Z",
+      "tmdb_id": "421467"
+    },
+    {
       "title": "Godzilla vs. Biollante",
       "year": 1989,
       "runtime_seconds": 6147,
@@ -1516,18 +1528,6 @@
       ],
       "date_added": "2026-06-05T02:38:46.8761119Z",
       "tmdb_id": "823464"
-    },
-    {
-      "title": "The Return of Godzilla",
-      "year": 1984,
-      "runtime_seconds": 6127,
-      "genres": [
-        "Action",
-        "Horror",
-        "Science Fiction"
-      ],
-      "date_added": "2026-06-17T00:26:22.7350000Z",
-      "tmdb_id": "421467"
     },
     {
       "title": "Ghidorah, the Three-Headed Monster",
@@ -3407,18 +3407,6 @@
       "tmdb_id": "81994"
     },
     {
-      "title": "Bandit: Bandit's Silver Angel",
-      "year": 1994,
-      "runtime_seconds": 5451,
-      "genres": [
-        "Comedy",
-        "Action",
-        "TV Movie"
-      ],
-      "date_added": "2026-06-22T01:23:57.2105846Z",
-      "tmdb_id": "81996"
-    },
-    {
       "title": "Bandit: Bandit, Bandit",
       "year": 1994,
       "runtime_seconds": 5502,
@@ -3429,6 +3417,18 @@
       ],
       "date_added": "2026-06-22T00:35:05.8910000Z",
       "tmdb_id": "81993"
+    },
+    {
+      "title": "Bandit: Bandit's Silver Angel",
+      "year": 1994,
+      "runtime_seconds": 5451,
+      "genres": [
+        "Comedy",
+        "Action",
+        "TV Movie"
+      ],
+      "date_added": "2026-06-22T01:23:57.2105846Z",
+      "tmdb_id": "81996"
     },
     {
       "title": "Bandit: Beauty and the Bandit",

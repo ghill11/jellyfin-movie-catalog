@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T04:11:23.9080638Z",
-  "count": 358,
+  "generated_at": "2026-12-30T00:42:54.7728320Z",
+  "count": 359,
   "movies": [
     {
       "title": "28 Days Later",
@@ -3044,6 +3044,19 @@
       ],
       "date_added": "2025-07-04T03:25:15.6779971Z",
       "tmdb_id": "680"
+    },
+    {
+      "title": "Rambo III",
+      "year": 1988,
+      "runtime_seconds": 6050,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Thriller",
+        "War"
+      ],
+      "date_added": "2026-12-30T00:40:43.4134784Z",
+      "tmdb_id": "1370"
     },
     {
       "title": "Rambo: First Blood Part II",

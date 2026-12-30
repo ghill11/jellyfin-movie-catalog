@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T16:35:15.6690044Z",
-  "count": 361,
+  "generated_at": "2026-12-30T21:35:28.7840424Z",
+  "count": 362,
   "movies": [
     {
       "title": "28 Days Later",
@@ -3962,6 +3962,18 @@
       ],
       "date_added": "2025-12-16T01:53:45.2742075Z",
       "tmdb_id": "296"
+    },
+    {
+      "title": "Terminator Genisys",
+      "year": 2015,
+      "runtime_seconds": 7500,
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Thriller"
+      ],
+      "date_added": "2026-12-30T21:16:51.9114272Z",
+      "tmdb_id": "87101"
     },
     {
       "title": "Thunderbolts*",

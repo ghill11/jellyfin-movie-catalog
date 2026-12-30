@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T21:35:40.0080270Z",
-  "count": 362,
+  "generated_at": "2026-12-30T23:23:17.7820942Z",
+  "count": 363,
   "movies": [
     {
       "title": "28 Days Later",
@@ -3974,6 +3974,19 @@
       ],
       "date_added": "2026-12-30T21:16:51.9114272Z",
       "tmdb_id": "87101"
+    },
+    {
+      "title": "Terminator: Dark Fate",
+      "year": 2019,
+      "runtime_seconds": 7355,
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "date_added": "2026-12-30T23:20:50.8824365Z",
+      "tmdb_id": "290859"
     },
     {
       "title": "Thunderbolts*",

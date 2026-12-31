@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T16:11:12.1650963Z",
-  "count": 364,
+  "generated_at": "2026-12-31T18:13:24.4722962Z",
+  "count": 365,
   "movies": [
     {
       "title": "28 Days Later",
@@ -4032,6 +4032,18 @@
       ],
       "date_added": "2026-12-31T16:08:28.5265696Z",
       "tmdb_id": "1621"
+    },
+    {
+      "title": "Tremors",
+      "year": 1990,
+      "runtime_seconds": 5769,
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Science Fiction"
+      ],
+      "date_added": "2026-12-31T18:10:27.8596758Z",
+      "tmdb_id": "9362"
     },
     {
       "title": "Troy",

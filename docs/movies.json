@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T21:43:52.5094673Z",
-  "count": 367,
+  "generated_at": "2027-01-01T00:13:25.5130499Z",
+  "count": 368,
   "movies": [
     {
       "title": "28 Days Later",
@@ -316,6 +316,18 @@
       ],
       "date_added": "2026-05-26T01:12:27.7859932Z",
       "tmdb_id": "44833"
+    },
+    {
+      "title": "The Beastmaster",
+      "year": 1982,
+      "runtime_seconds": 7010,
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Action"
+      ],
+      "date_added": "2027-01-01T00:10:04.8684986Z",
+      "tmdb_id": "16441"
     },
     {
       "title": "Beauty and the Beast",

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T02:01:19.7137450Z",
-  "count": 369,
+  "generated_at": "2027-01-01T04:38:21.2458184Z",
+  "count": 370,
   "movies": [
     {
       "title": "28 Days Later",
@@ -756,6 +756,18 @@
       ],
       "date_added": "2026-06-20T16:18:07.3100383Z",
       "tmdb_id": "864"
+    },
+    {
+      "title": "The Core",
+      "year": 2003,
+      "runtime_seconds": 7989,
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Thriller"
+      ],
+      "date_added": "2027-01-01T04:13:41.5164787Z",
+      "tmdb_id": "9341"
     },
     {
       "title": "Coyote vs. Acme",

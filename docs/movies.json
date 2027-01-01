@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T19:19:05.4687660Z",
-  "count": 372,
+  "generated_at": "2027-01-01T20:51:30.7501017Z",
+  "count": 373,
   "movies": [
     {
       "title": "28 Days Later",
@@ -455,6 +455,16 @@
       ],
       "date_added": "2026-02-21T18:35:24.3438246Z",
       "tmdb_id": "8851"
+    },
+    {
+      "title": "Bloodsport",
+      "year": 1988,
+      "runtime_seconds": 5434,
+      "genres": [
+        "Action"
+      ],
+      "date_added": "2027-01-01T20:49:10.9676497Z",
+      "tmdb_id": "11690"
     },
     {
       "title": "Braveheart",

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T20:51:30.7501017Z",
-  "count": 373,
+  "generated_at": "2027-01-02T00:08:12.6087959Z",
+  "count": 374,
   "movies": [
     {
       "title": "28 Days Later",
@@ -4299,6 +4299,17 @@
       ],
       "date_added": "2026-06-03T02:42:52.3350154Z",
       "tmdb_id": "787699"
+    },
+    {
+      "title": "The Wraith",
+      "year": 1986,
+      "runtime_seconds": 5437,
+      "genres": [
+        "Action",
+        "Science Fiction"
+      ],
+      "date_added": "2027-01-02T00:05:02.6570780Z",
+      "tmdb_id": "10017"
     },
     {
       "title": "Wrong Turn",

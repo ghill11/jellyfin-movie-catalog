@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T03:45:08.0990651Z",
-  "count": 375,
+  "generated_at": "2027-01-02T03:45:54.6576686Z",
+  "count": 374,
   "movies": [
     {
       "title": "28 Days Later",
@@ -2434,18 +2434,6 @@
       ],
       "date_added": "2025-07-01T01:37:54.3227144Z",
       "tmdb_id": "605"
-    },
-    {
-      "title": "Maximum Overdrive",
-      "year": 1986,
-      "runtime_seconds": 5765,
-      "genres": [
-        "Horror",
-        "Action",
-        "Science Fiction"
-      ],
-      "date_added": "2027-01-02T03:40:19.7335158Z",
-      "tmdb_id": "9980"
     },
     {
       "title": "Meatballs",

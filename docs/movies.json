@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:41:25.5490543Z",
+  "generated_at": "2027-01-02T03:42:22.9938591Z",
   "count": 375,
   "movies": [
     {
@@ -4068,15 +4068,16 @@
       "tmdb_id": "986056"
     },
     {
-      "title": "Time Cop: Justice Has A New Name",
-      "year": 2022,
+      "title": "Timecop",
+      "year": 1994,
       "runtime_seconds": 5841,
       "genres": [
-        "Short",
+        "Thriller",
+        "Science Fiction",
         "Action"
       ],
       "date_added": "2027-01-02T02:03:23.4173793Z",
-      "tmdb_id": "1022359"
+      "tmdb_id": "8831"
     },
     {
       "title": "Top Gun",

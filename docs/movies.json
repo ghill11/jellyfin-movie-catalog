@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T03:45:54.6576686Z",
-  "count": 374,
+  "generated_at": "2027-01-02T03:47:53.6372446Z",
+  "count": 375,
   "movies": [
     {
       "title": "28 Days Later",
@@ -1186,6 +1186,18 @@
       ],
       "date_added": "2025-07-03T14:53:52.1810770Z",
       "tmdb_id": "8738"
+    },
+    {
+      "title": "First Blood",
+      "year": 1982,
+      "runtime_seconds": 5506,
+      "genres": [
+        "Action",
+        "Thriller",
+        "Drama"
+      ],
+      "date_added": "2026-12-29T02:32:16.8526306Z",
+      "tmdb_id": "1368"
     },
     {
       "title": "Flight of the Navigator",
@@ -2436,6 +2448,18 @@
       "tmdb_id": "605"
     },
     {
+      "title": "Maximum Overdrive",
+      "year": 1986,
+      "runtime_seconds": 5765,
+      "genres": [
+        "Horror",
+        "Action",
+        "Science Fiction"
+      ],
+      "date_added": "2027-01-02T03:40:19.7335158Z",
+      "tmdb_id": "9980"
+    },
+    {
       "title": "Meatballs",
       "year": 1979,
       "runtime_seconds": 5613,
@@ -3146,19 +3170,6 @@
         "War"
       ],
       "date_added": "2026-12-29T04:08:50.5804801Z",
-      "tmdb_id": "1369"
-    },
-    {
-      "title": "Rambo: First Blood Part II",
-      "year": 1985,
-      "runtime_seconds": 5506,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Thriller",
-        "War"
-      ],
-      "date_added": "2026-12-29T02:32:16.8526306Z",
       "tmdb_id": "1369"
     },
     {
